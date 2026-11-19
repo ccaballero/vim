@@ -99,7 +99,7 @@ let g:gitgutter_sign_modified='◆'
 set signcolumn=yes
 
 " vim ale
-let g:ale_linter={
+let g:ale_linters={
 \    'javascript':['eslint'],
 \}
 let g:ale_fixers={
